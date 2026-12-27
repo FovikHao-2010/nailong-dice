@@ -5,12 +5,13 @@
     "name": "奶龙骰子",
     "description": "纠结交给奶龙：掷骰子、抛硬币、今日运势、吃什么、要不要，一键出结果。",
     "preview": [
-      "media/preview.png",
-      "media/preview2.png",
-      "media/preview3.png"
+      "media/1.png",
+      "media/2.png",
+      "media/3.png",
+      "media/4.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/cover.png",
+    "cover": "media/c.png",
     "author": [
       {
         "name": "z6wnhnr27s",
