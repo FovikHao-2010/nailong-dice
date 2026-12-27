@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "com.nailong.dice",
+    "restype": "quick_app",
+    "name": "奶龙骰子",
+    "description": "纠结交给奶龙：掷骰子、抛硬币、今日运势、吃什么、要不要，一键出结果。",
+    "preview": [
+      "media/preview.png",
+      "media/preview2.png",
+      "media/preview3.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "z6wnhnr27s",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/nailong-dice-v1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
