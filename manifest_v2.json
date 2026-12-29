@@ -2,16 +2,16 @@
   "item": {
     "id": "io.github.fovikhao2010.dice",
     "restype": "quick_app",
-    "name": "奶龙骰子",
-    "description": "纠结交给奶龙：掷骰子、抛硬币、今日运势、吃什么、要不要，一键出结果。",
+    "name": "星芽骰子",
+    "description": "星芽骰子——纠结交给星芽，一键出结果。掷骰子、抛硬币、今日运势、吃什么、要不要，选择困难一键解决，完全离线。星芽小精灵形象为作者原创。",
     "preview": [
-      "media/dicep1.png",
-      "media/dicep2.png",
-      "media/dicep3.png",
-      "media/diceip.png"
+      "media/preview1.png",
+      "media/preview2.png",
+      "media/preview3.png",
+      "media/preview-ip.png"
     ],
-    "icon": "media/icon.png",
-    "cover": "media/cover-v3.png",
+    "icon": "media/icon.webp",
+    "cover": "media/cover-xingya.png",
     "author": [
       {
         "name": "z6wnhnr27s",
@@ -22,9 +22,15 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.1",
-      "file_name": "downloads/dice.rpk",
-      "versionCode": 2
+      "version": "1.1.0",
+      "file_name": "downloads/xingya-dice-v1.1.0.rpk",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "品牌更名为星芽骰子，图标与界面形象换为原创星芽小精灵，功能不变。"
+        }
+      ]
     }
   },
   "ext": {}
