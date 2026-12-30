@@ -3,7 +3,7 @@
     "id": "io.github.fovikhao2010.dice",
     "restype": "quick_app",
     "name": "星芽骰子",
-    "description": "星芽骰子——纠结交给星芽，一键出结果。掷骰子、抛硬币、今日运势、吃什么、要不要，选择困难一键解决，完全离线。星芽小精灵形象为作者原创。",
+    "description": "星芽骰子——纠结交给星芽，一键出结果。掷骰子、抛硬币、今日运势、吃什么、要不要，选择困难一键解决，完全离线。现已适配小米手环 9 / 9 Pro / 10 / 10 Pro / 11，REDMI Watch 6 同样可用。星芽小精灵形象为作者原创。",
     "preview": [
       "media/preview1.png",
       "media/preview2.png",
@@ -31,6 +31,31 @@
           "content": "品牌更名为星芽骰子，图标与界面形象换为原创星芽小精灵，功能不变。"
         }
       ]
+    },
+    "xmb10": {
+      "version": "1.2.0",
+      "file_name": "downloads/dice-v1.2.0-xmb10-xmb11.rpk",
+      "versionCode": 4
+    },
+    "xmb10p": {
+      "version": "1.2.0",
+      "file_name": "downloads/dice-v1.2.0-xmb9p-xmb10p.rpk",
+      "versionCode": 4
+    },
+    "xmb11": {
+      "version": "1.2.0",
+      "file_name": "downloads/dice-v1.2.0-xmb10-xmb11.rpk",
+      "versionCode": 4
+    },
+    "xmb9": {
+      "version": "1.2.0",
+      "file_name": "downloads/dice-v1.2.0-xmb9.rpk",
+      "versionCode": 4
+    },
+    "xmb9p": {
+      "version": "1.2.0",
+      "file_name": "downloads/dice-v1.2.0-xmb9p-xmb10p.rpk",
+      "versionCode": 4
     }
   },
   "ext": {}
