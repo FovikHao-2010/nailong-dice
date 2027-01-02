@@ -22,10 +22,14 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.1.0",
-      "file_name": "downloads/xingya-dice-v1.1.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/dice-v1.3.0-watch.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "v1.3.0 更新：\n- 新增掷骰历史：最近 10 次结果自动记录（关掉重开还在），界面显示最近几次和大小统计。\n- 新增大小判定：4–6 点为大、1–3 点为小，结果和历史里都会标明。\n- 新增「退出」按钮，返回键直接退出。\n- 修复连点骰子会叠加多个动画定时器的问题，掷骰中其它按钮暂时锁定。"
+        },
         {
           "version": "1.1.0",
           "content": "品牌更名为星芽骰子，图标与界面形象换为原创星芽小精灵，功能不变。"
@@ -33,29 +37,63 @@
       ]
     },
     "xmb10": {
-      "version": "1.2.0",
-      "file_name": "downloads/dice-v1.2.0-xmb10-xmb11.rpk",
-      "versionCode": 4
+      "version": "1.3.0",
+      "file_name": "downloads/dice-v1.3.0-xmb10-xmb11.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "v1.3.0 更新：\n- 新增掷骰历史：最近 10 次结果自动记录（关掉重开还在），界面显示最近几次和大小统计。\n- 新增大小判定：4–6 点为大、1–3 点为小，结果和历史里都会标明。\n- 新增「退出」按钮，返回键直接退出。\n- 修复连点骰子会叠加多个动画定时器的问题，掷骰中其它按钮暂时锁定。"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.2.0",
-      "file_name": "downloads/dice-v1.2.0-xmb9p-xmb10p.rpk",
-      "versionCode": 4
+      "version": "1.3.0",
+      "file_name": "downloads/dice-v1.3.0-xmb9p-xmb10p.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "v1.3.0 更新：\n- 新增掷骰历史：最近 10 次结果自动记录（关掉重开还在），界面显示最近几次和大小统计。\n- 新增大小判定：4–6 点为大、1–3 点为小，结果和历史里都会标明。\n- 新增「退出」按钮，返回键直接退出。\n- 修复连点骰子会叠加多个动画定时器的问题，掷骰中其它按钮暂时锁定。"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.2.0",
-      "file_name": "downloads/dice-v1.2.0-xmb10-xmb11.rpk",
-      "versionCode": 4
+      "version": "1.3.0",
+      "file_name": "downloads/dice-v1.3.0-xmb10-xmb11.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "",
+          "content": "v1.3.0 更新：\n- 新增掷骰历史：最近 10 次结果自动记录（关掉重开还在），界面显示最近几次和大小统计。\n- 新增大小判定：4–6 点为大、1–3 点为小，结果和历史里都会标明。\n- 新增「退出」按钮，返回键直接退出。\n- 修复连点骰子会叠加多个动画定时器的问题，掷骰中其它按钮暂时锁定。"
+        },
+        {
+          "version": "1.3.0",
+          "content": "v1.3.0 更新：\n- 新增掷骰历史：最近 10 次结果自动记录（关掉重开还在），界面显示最近几次和大小统计。\n- 新增大小判定：4–6 点为大、1–3 点为小，结果和历史里都会标明。\n- 新增「退出」按钮，返回键直接退出。\n- 修复连点骰子会叠加多个动画定时器的问题，掷骰中其它按钮暂时锁定。"
+        }
+      ]
     },
     "xmb9": {
-      "version": "1.2.0",
-      "file_name": "downloads/dice-v1.2.0-xmb9.rpk",
-      "versionCode": 4
+      "version": "1.3.0",
+      "file_name": "downloads/dice-v1.3.0-xmb9.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "v1.3.0 更新：\n- 新增掷骰历史：最近 10 次结果自动记录（关掉重开还在），界面显示最近几次和大小统计。\n- 新增大小判定：4–6 点为大、1–3 点为小，结果和历史里都会标明。\n- 新增「退出」按钮，返回键直接退出。\n- 修复连点骰子会叠加多个动画定时器的问题，掷骰中其它按钮暂时锁定。"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.2.0",
-      "file_name": "downloads/dice-v1.2.0-xmb9p-xmb10p.rpk",
-      "versionCode": 4
+      "version": "1.3.0",
+      "file_name": "downloads/dice-v1.3.0-xmb9p-xmb10p.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "v1.3.0 更新：\n- 新增掷骰历史：最近 10 次结果自动记录（关掉重开还在），界面显示最近几次和大小统计。\n- 新增大小判定：4–6 点为大、1–3 点为小，结果和历史里都会标明。\n- 新增「退出」按钮，返回键直接退出。\n- 修复连点骰子会叠加多个动画定时器的问题，掷骰中其它按钮暂时锁定。"
+        }
+      ]
     }
   },
   "ext": {}
